@@ -1,0 +1,15 @@
+{
+  "language": "zh_CN",
+  "domain": "keyauth.cc",
+  "port": 443,
+  "timeout": 2,
+  "ping_times": 4,
+  "max_delay": 200,
+  "max_loss_rate": 0.25,
+  "use_http": false,
+  "use_cloudflare_ips": true,
+  "max_workers": 50,
+  "window_width": 800,
+  "window_height": 600
+}
+
